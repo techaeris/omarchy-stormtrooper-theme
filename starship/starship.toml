@@ -1,0 +1,44 @@
+# Omarchy Stormtrooper — Starship Prompt
+# Minimal prompt mapped to the Omarchy Stormtrooper palette
+# Palette: Base (#181A1C) | Border (#2E343A) | Muted (#8E969E) |
+#          Foreground (#D8DCE0) | Accent (#EAECEE) | Critical (#C74B4B)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #EAECEE)"
+error_symbol = "[❯](dimmed #8E969E)"
+
+[directory]
+style = "#8E969E"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #8E969E"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#C74B4B"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#D8DCE0"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#D8DCE0"
+modified = "[●](#EAECEE) "
+untracked = "[?](#EAECEE) "
+deleted = "[×](#C74B4B) "
+conflicted = "[!](#C74B4B bold) "
+staged = "[+](#D8DCE0) "
+renamed = "[»](#D8DCE0) "
+ahead = "[⇡${count}](#D8DCE0) "
+behind = "[⇣${count}](#8E969E) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#EAECEE) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#8E969E) "

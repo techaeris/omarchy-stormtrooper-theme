@@ -1,0 +1,53 @@
+# Omarchy Stormtrooper — Mako Notification Theme
+# Surface (#212427), Base (#181A1C), Foreground (#D8DCE0),
+# Border (#2E343A), Muted (#8E969E), Accent (#EAECEE / #C74B4B)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#212427EE
+text-color=#D8DCE0
+border-size=1
+border-color=#EAECEE
+border-radius=0
+progress-color=over #EAECEE44
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#212427E6
+text-color=#8E969E
+border-color=#2E343A
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#212427EE
+text-color=#D8DCE0
+border-color=#EAECEE
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#181A1CF5
+text-color=#D8DCE0
+border-color=#C74B4B
+border-size=3
+default-timeout=0
+ignore-timeout=1
