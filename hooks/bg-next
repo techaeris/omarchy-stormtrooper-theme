@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Omarchy background-next hook: seamlessly adapt the active wallpaper for mismatched
+# external monitor aspect ratios (16:9, 21:9 5K2K, 32:9, portrait, etc.) without cropping.
+set -u
+
+for candidate in \
+  "$HOME/.local/bin/omarchy-adapt-wallpapers" \
+  "$HOME/.config/omarchy/themes/stormtrooper/scripts/adapt-wallpapers.sh"; do
+  if [[ -x "$candidate" ]]; then
+    "$candidate" >/dev/null 2>&1 || true
+    break
+  fi
+done
